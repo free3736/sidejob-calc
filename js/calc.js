@@ -163,7 +163,9 @@
   function deliveryRender() {
     var gross = dh.count * dh.fee;
     var pay = gross * 0.802; // 월 보수액
-    var wh = withholding(gross, dh.rate);
+    // 선택값은 지방소득세를 포함한 합계 세율(3.3% / 2.2%) → 소득세율(3% / 2%)로 환산
+    var incomeRate = dh.rate === 0.022 ? 0.02 : 0.03;
+    var wh = withholding(gross, incomeRate);
     var accident = Math.floor(pay * 0.0176 / 2);
     var employ = pay < 800000 ? 0 : Math.floor(Math.max(pay, 1330000) * 0.016 / 2);
     var net = gross - wh.total - accident - employ;
