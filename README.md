@@ -9,11 +9,17 @@
 
 | 경로 | 내용 |
 |---|---|
-| `index.html` | 계산기 5종(3.3% 원천징수·크몽·쿠팡 파트너스·크티·미리캔버스) + 가이드 목록 |
+| `index.html` | 계산기 5종(3.3% 원천징수·크몽·쿠팡 파트너스·크티·미리캔버스) + 가이드 10편 목록 |
 | `guides/coupang-partners.html` | 쿠팡 파트너스 가입·최종 승인·정산 총정리 |
 | `guides/kmong-fees.html` | 크몽 전자책·템플릿 판매 수수료와 실수령액 |
 | `guides/miricanvas-contributor.html` | 미리캔버스 디자인허브 기여자 가입·AI 정책·정산 |
 | `guides/ctee-fees.html` | 크티(CTEE) 수수료·정산 |
+| `guides/baemin-delivery-net-pay.html` | 배민·쿠팡이츠 배달파트너 실수령액 — 3.3%·산재·고용보험 공제 |
+| `guides/withholding-tax-3-3.html` | 3.3% 원천징수 계산법과 5월 종합소득세 환급 기준 |
+| `guides/platform-insurance.html` | 배달라이더 산재보험·고용보험 공제 기준 |
+| `guides/njob-tax-filing.html` | 직장인 N잡 부업 세금 — 연말정산과 5월 합산 신고 |
+| `guides/digital-asset-royalty.html` | 미리캔버스·디지털 파일 로열티 수익 정산과 세금 기초 |
+| `guides/free-web-monetization-guide.html` | 0원으로 시작하는 무료 웹 도구·제휴·광고 수익 구조 |
 | `about.html` / `privacy.html` | 사이트 소개 / 개인정보처리방침 |
 | `css/style.css`, `js/calc.js` | 스타일, 계산 로직 |
 | `sitemap.xml`, `robots.txt`, `ads.txt` | 검색엔진·광고 설정 |
