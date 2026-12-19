@@ -124,3 +124,41 @@ footer.site a { color: var(--ink-2); }
 .link-list a span { display: block; font-weight: 400; color: var(--muted); font-size: 13px; margin-top: 2px; }
 .link-list a:hover { border-color: var(--accent); }
 .small { font-size: 13px; color: var(--muted); }
+/* 선택 상자 (2026-12-20 추가) */
+.calc .field select { flex: 1; min-width: 0; border: 0; background: transparent; color: var(--ink); font: inherit; font-size: 15px; font-weight: 700; padding: 10px 0; outline: none; cursor: pointer; }
+.calc .field select option { color: var(--ink); background: var(--paper); }
+/* 데이터 표 (2026-12-20 추가) */
+.table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+table.data { width: 100%; border-collapse: collapse; font-size: 14px; margin: 12px 0 2px; }
+table.data th, table.data td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; }
+table.data th { background: var(--accent-tint); color: var(--ink); font-weight: 700; }
+table.data td.num, table.data th.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+table.data td[colspan] { color: var(--ink-2); }
+/* 추가 계산기 카드 링크 */
+.tool-link { display: block; text-decoration: none; color: var(--ink); }
+.tool-link:hover { border-color: var(--accent); color: var(--ink); }
+.tool-link .more { display: inline-block; margin-top: 8px; color: var(--accent); font-weight: 700; font-size: 13px; }
+.tool-link .new { display: inline-block; font-size: 11.5px; font-weight: 700; color: var(--gold); background: var(--gold-tint); border-radius: 999px; padding: 2px 8px; margin-left: 6px; vertical-align: middle; }
+/* 추천 상품 박스 — 운영자 직접 판매 상품 연결 (2026-12-20) */
+.promo {
+  margin-top: 18px;
+  border: 1px solid color-mix(in srgb, var(--gold) 46%, var(--line));
+  background: linear-gradient(180deg, var(--gold-tint), var(--paper) 72%);
+  border-radius: var(--radius);
+  padding: 16px 18px;
+}
+.promo .promo-head { display: flex; align-items: baseline; justify-content: space-between; gap: 6px 12px; flex-wrap: wrap; margin-bottom: 10px; }
+.promo h3 { margin: 0; font-size: 16px; letter-spacing: -.01em; }
+.promo .promo-label { font-size: 12px; font-weight: 700; color: var(--gold); }
+.promo-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+@media (max-width: 780px) { .promo-grid { grid-template-columns: 1fr; } }
+.promo-item { display: flex; flex-direction: column; gap: 4px; background: var(--paper); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; text-decoration: none; color: var(--ink); }
+.promo-item:hover { border-color: var(--gold); color: var(--ink); }
+.promo-item .price { font-size: 12px; font-weight: 700; color: var(--accent); background: var(--accent-tint); border-radius: 999px; padding: 2px 9px; width: fit-content; }
+.promo-item strong { font-size: 14.5px; line-height: 1.4; letter-spacing: -.01em; }
+.promo-item .desc { font-size: 12.5px; color: var(--muted); line-height: 1.5; }
+.promo-item .go { font-size: 12.5px; font-weight: 700; color: var(--gold); margin-top: 2px; }
+.promo .note { margin-top: 10px; }
+.faq h3 { margin: 16px 0 4px; font-size: 16px; }
+.faq h3:first-of-type { margin-top: 4px; }
+.faq p { margin: 0; color: var(--ink-2); font-size: 14.5px; }
