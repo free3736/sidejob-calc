@@ -172,7 +172,7 @@
     var cost = dh.fuel + dh.other;
     var take = net - cost;
     setText('dh-gross', won(gross));
-    setText('dh-wh-label', '원천징수 (' + (dh.rate === 0.02 ? '2.2%' : '3.3%') + ')');
+    setText('dh-wh-label', '원천징수 (' + (incomeRate === 0.02 ? '2.2%' : '3.3%') + ')');
     setText('dh-wh', '-' + won(wh.total));
     setText('dh-acc', '-' + won(accident));
     setText('dh-emp', '-' + won(employ));
