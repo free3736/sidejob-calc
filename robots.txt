@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://free3736.github.io/sidejob-calc/sitemap.xml
