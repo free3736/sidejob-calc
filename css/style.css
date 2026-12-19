@@ -159,6 +159,15 @@ table.data td[colspan] { color: var(--ink-2); }
 .promo-item .desc { font-size: 12.5px; color: var(--muted); line-height: 1.5; }
 .promo-item .go { font-size: 12.5px; font-weight: 700; color: var(--gold); margin-top: 2px; }
 .promo .note { margin-top: 10px; }
+/* 쿠팡 파트너스 제휴 추천 카드 (2026-12-20) */
+.promo.cps { border-color: color-mix(in srgb, var(--accent) 38%, var(--line)); background: linear-gradient(180deg, var(--accent-tint), var(--paper) 72%); }
+.promo.cps .promo-label { color: var(--accent-2); }
+.promo-grid.single { grid-template-columns: 1fr; }
+.promo.cps .promo-item { background: var(--paper); border-color: color-mix(in srgb, var(--accent) 22%, var(--line)); }
+.promo.cps .promo-item:hover { border-color: var(--accent); }
+.promo.cps .promo-item .price { color: var(--gold); background: var(--gold-tint); }
+.promo.cps .promo-item .go { color: var(--accent-2); }
+.promo .cps-disc { margin-top: 10px; font-size: 11.5px; color: var(--muted); }
 .faq h3 { margin: 16px 0 4px; font-size: 16px; }
 .faq h3:first-of-type { margin-top: 4px; }
 .faq p { margin: 0; color: var(--ink-2); font-size: 14.5px; }
